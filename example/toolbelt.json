@@ -1,0 +1,6 @@
+{
+    "tools": [
+        "tools.ts",
+        "analyze.ts"
+    ]
+}
